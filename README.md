@@ -26,11 +26,7 @@
 
 </div>
 
-## 📊 آمار گیت‌هاب من
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hassanahmadi1&show_icons=true&theme=radical" alt="آمار گیت‌هاب" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanahmadi1&layout=compact&theme=radical" alt="زبان‌های پراستفاده" />
-</div>
+
 
 ## 📂 پروژه‌های شاخص
 
@@ -71,8 +67,6 @@
 
 </div>
 
-## 📈 آمار بازدید
-![Profile views](https://gpvc.arturio.dev/hassanahmadi1)
 
 ## 🎯 اهداف سال ۲۰۲۶
 - ✅ انتشار ۱۰ پروژه متن‌باز جدید
@@ -92,12 +86,6 @@
   <sub>✨ طراحی شده با ❤️ برای جامعه متن‌باز</sub>
   <br>
   <sub>⭐️ از دیدن شما در پروفایلم خوشحالم!</sub>
-  <br>
-  <a href="https://github.com/hassanahmadi1?tab=repositories">
-    <img src="https://img.shields.io/badge/مشاهده_همه_پروژه‌ها-📁-blue?style=for-the-badge" alt="همه پروژه‌ها" />
-  </a>
+
 </div>
 
-3. تصاویر و آمارها به صورت خودکار نمایش داده می‌شوند
-
-اگر نیاز به تغییر یا اضافه کردن بخش دیگری دارید، خوشحال می‌شوم کمک کنم.
