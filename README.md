@@ -62,8 +62,8 @@
 | ✉️ **ایمیل** | [HassanAhmadi142@gmail.com](mailto:HassanAhmadi142@gmail.com) |
 | 📱 **تلگرام** | [@Ahmaditel](https://t.me/Ahmaditel) |
 | 📲 **روبیکا** | [@hassanahmadiz](https://rubika.ir/hassanahmadiz) |
-| 🐦 **توییتر** | [@hassanahmadi_](https://twitter.com/hassanahmadi_) |
-| 💼 **لینکدین** | [hassan-ahmadi](https://linkedin.com/in/hassan-ahmadi) |
+| 🐦 **توییتر** | [@AhmadiTel](https://twitter.com/Ahmaditel) |
+| 💼 **لینکدین** | [AhmadiTel](https://linkedin.com/in/ahmaditel) |
 
 </div>
 
